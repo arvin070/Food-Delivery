@@ -18,7 +18,7 @@ export function AppHeader({ user }: { user: PublicUser }) {
   const roleLabel = ROLE_LABELS[user.role];
 
   return (
-    <header className="relative border-b border-slate-200 bg-white">
+    <header className="relative border-b-2 border-gold-400 bg-white">
       <div className="mx-auto flex h-16 max-w-6xl items-center gap-2 px-4 sm:gap-6 sm:px-6">
         <Link
           href="/"

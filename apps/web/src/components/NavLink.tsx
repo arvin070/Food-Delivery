@@ -21,7 +21,7 @@ export function NavLink({ href, children }: { href: string; children: React.Reac
       className={[
         'rounded-md px-3 py-2 text-sm font-medium transition',
         'focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600',
-        active ? 'bg-brand-50 text-brand-700' : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900',
+        active ? 'bg-green-700 text-white' : 'text-green-800 hover:bg-gold-100 hover:text-green-900',
       ].join(' ')}
     >
       {children}

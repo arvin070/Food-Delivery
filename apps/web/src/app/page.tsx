@@ -19,8 +19,8 @@ export default async function LandingPage() {
 
   return (
     <div className="min-h-dvh">
-      <header className="border-b border-slate-200 bg-white">
-        <div className="mx-auto flex h-16 max-w-6xl items-center px-4 sm:px-6">
+      <header className="border-b-2 border-gold-400 bg-white">
+        <div className="mx-auto flex min-h-16 max-w-6xl flex-wrap items-center gap-3 px-4 py-3 sm:px-6">
           <span className="text-lg font-bold tracking-tight text-brand-600">
             {serverConfig.appName}
           </span>
@@ -38,11 +38,11 @@ export default async function LandingPage() {
       </header>
 
       <main className="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6">
-        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
+        <h1 className="text-4xl font-bold tracking-tight text-green-900 sm:text-5xl">
           Meals, scheduled ahead and delivered to a checkpoint
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-600">
-          Lunch is not instant delivery. Book a meal for a future date and time slot, and we bring
+          Amma Veetu Suvai is not instant delivery. Book a meal for a future date and time slot, and we bring
           it to a place you already go — not a street address.
         </p>
 
@@ -58,14 +58,14 @@ export default async function LandingPage() {
         </div>
 
         <section className="mt-16 text-left">
-          <h2 className="text-center text-sm font-semibold uppercase tracking-wide text-slate-500">
+          <h2 className="text-center text-sm font-semibold uppercase tracking-wide text-green-700">
             Delivered to
           </h2>
           <ul className="mx-auto mt-5 grid max-w-xl grid-cols-2 gap-3 sm:grid-cols-3">
             {CHECKPOINTS.map((label) => (
               <li
                 key={label}
-                className="rounded-lg bg-white px-3 py-3 text-center text-sm font-medium text-slate-700 ring-1 ring-slate-200"
+                className="rounded-lg border-t-4 border-gold-400 bg-white px-3 py-3 text-center text-sm font-medium text-green-800 shadow-sm ring-1 ring-gold-200"
               >
                 {label}
               </li>

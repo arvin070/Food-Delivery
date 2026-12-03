@@ -84,7 +84,7 @@ export function VendorAdminList({ vendors }: { vendors: VendorSummary[] }) {
           <div>
             <h2 className="text-base font-semibold text-slate-900">Create a vendor</h2>
             <p className="mt-1 text-sm text-slate-500">
-              The owner must already have a Lunch account — they are promoted to the vendor role.
+              The owner must already have a Amma Veetu Suvai account — they are promoted to the vendor role.
             </p>
           </div>
 

@@ -104,7 +104,7 @@ export async function answerQuestion(
     ];
     if (intent === "ORDER") {
       result.answer =
-        "Here is the latest recorded status from Lunch (up to 20 meal lines). No live location or arrival estimate is available from these records.";
+        "Here is the latest recorded status from Amma Veetu Suvai (up to 20 meal lines). No live location or arrival estimate is available from these records.";
       result.facts = [
         { label: "Order " + order.orderNumber, value: order.status },
         ...order.items.map((i) => ({

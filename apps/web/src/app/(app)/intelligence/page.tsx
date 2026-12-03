@@ -2,7 +2,7 @@ import { UserRole, type IntelligenceOptions } from "@lunch/shared";
 import { requireRole } from "@/lib/session";
 import { apiServer } from "@/lib/api.server";
 import { IntelligenceDashboard } from "@/components/intelligence/IntelligenceDashboard";
-export const metadata = { title: "Lunch assistant" };
+export const metadata = { title: "Amma Veetu Suvai assistant" };
 export default async function Page() {
   await requireRole(
     [UserRole.CUSTOMER, UserRole.PARENT, UserRole.STUDENT],

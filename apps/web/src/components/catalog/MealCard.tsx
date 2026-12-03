@@ -29,7 +29,7 @@ export function MealCard({
   const lowStock = meal.remaining <= 5;
 
   return (
-    <li className="overflow-hidden rounded-lg border border-slate-200 bg-white transition hover:border-brand-300 hover:shadow-sm">
+    <li className="overflow-hidden rounded-lg border border-gold-200 bg-white transition hover:border-brand-400 hover:shadow-sm">
       <Link href={href} className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600">
         {meal.imageUrl ? (
           // eslint-disable-next-line @next/next/no-img-element
@@ -40,14 +40,14 @@ export function MealCard({
             loading="lazy"
           />
         ) : (
-          <div className="flex h-36 w-full items-center justify-center bg-slate-100 text-sm text-slate-400">
+          <div className="flex h-36 w-full items-center justify-center bg-gold-50 text-sm text-gold-700">
             No photo
           </div>
         )}
 
         <div className="p-4">
           <div className="flex items-start justify-between gap-2">
-            <h3 className="text-base font-semibold text-slate-900">{meal.name}</h3>
+            <h3 className="text-base font-semibold text-green-900">{meal.name}</h3>
             <span
               className={`mt-1.5 h-2.5 w-2.5 shrink-0 rounded-full ${FOOD_TYPE_DOT[meal.foodType] ?? 'bg-slate-400'}`}
               title={FOOD_TYPE_LABELS[meal.foodType] ?? meal.foodType}
@@ -64,7 +64,7 @@ export function MealCard({
           )}
 
           <div className="mt-3 flex items-baseline justify-between gap-2">
-            <span className="text-lg font-semibold text-slate-900">
+            <span className="text-lg font-semibold text-brand-700">
               {formatCurrency(meal.price)}
             </span>
             {meal.nutrition.calories !== null && (

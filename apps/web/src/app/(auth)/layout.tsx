@@ -16,10 +16,10 @@ export default async function AuthLayout({ children }: { children: React.ReactNo
         <Link href="/" className="block text-center text-2xl font-bold tracking-tight text-brand-600">
           {serverConfig.appName}
         </Link>
-        <p className="mt-1 text-center text-sm text-slate-500">
+        <p className="mt-1 text-center text-sm text-green-700">
           Scheduled meals, delivered to your checkpoint
         </p>
-        <div className="mt-8 rounded-xl bg-white px-6 py-8 shadow-sm ring-1 ring-slate-200 sm:px-10">
+        <div className="mt-8 rounded-xl border-t-4 border-gold-400 bg-white px-6 py-8 shadow-sm ring-1 ring-green-200 sm:px-10">
           {children}
         </div>
       </div>

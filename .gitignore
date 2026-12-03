@@ -20,3 +20,11 @@ deploy/release.env.failed
 
 test-results/
 playwright-report/
+
+# Native mobile build output and signing material
+apps/mobile/.build/
+apps/mobile/artifacts/
+**/xcuserdata/
+**/DerivedData/
+*.keystore
+*.jks

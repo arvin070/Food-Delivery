@@ -11,14 +11,14 @@ export function Stat({
   tone?: 'default' | 'brand' | 'warning' | 'success';
 }) {
   const tones = {
-    default: 'text-slate-900',
+    default: 'text-green-900',
     brand: 'text-brand-600',
-    warning: 'text-amber-600',
+    warning: 'text-gold-700',
     success: 'text-green-600',
   };
 
   return (
-    <div className="rounded-lg border border-slate-200 bg-white p-4">
+    <div className="rounded-lg border border-gold-200 bg-white p-4">
       <dt className="text-sm text-slate-500">{label}</dt>
       <dd className={`mt-1 text-2xl font-semibold tabular-nums ${tones[tone]}`}>{value}</dd>
       {hint && <p className="mt-1 text-xs text-slate-500">{hint}</p>}
@@ -37,8 +37,8 @@ export function CapacityBar({
   total: number;
 }) {
   const pct = total > 0 ? Math.min(100, Math.round((used / total) * 100)) : 0;
-  // Amber past three-quarters, red when full — the two points a kitchen cares about.
-  const colour = pct >= 100 ? 'bg-red-500' : pct >= 75 ? 'bg-amber-500' : 'bg-brand-500';
+  // Gold past three-quarters, red when full — the two points a kitchen cares about.
+  const colour = pct >= 100 ? 'bg-red-500' : pct >= 75 ? 'bg-gold-500' : 'bg-green-600';
 
   return (
     <div>

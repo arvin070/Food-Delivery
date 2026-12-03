@@ -50,7 +50,7 @@ export function MobileNav({ items, userName, roleLabel }: {
         aria-expanded={open}
         aria-controls="mobile-nav-panel"
         aria-label={open ? 'Close menu' : 'Open menu'}
-        className="inline-flex items-center justify-center rounded-md p-2 text-slate-600 hover:bg-slate-100 hover:text-slate-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
+        className="inline-flex items-center justify-center rounded-md p-2 text-green-700 hover:bg-gold-100 hover:text-green-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-600"
       >
         <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" strokeWidth={1.8} stroke="currentColor" aria-hidden="true">
           {open ? (
@@ -64,9 +64,9 @@ export function MobileNav({ items, userName, roleLabel }: {
       {open && (
         <div
           id="mobile-nav-panel"
-          className="absolute inset-x-0 top-16 z-20 border-b border-slate-200 bg-white shadow-lg"
+          className="absolute inset-x-0 top-16 z-20 border-b-2 border-gold-400 bg-white shadow-lg"
         >
-          <div className="border-b border-slate-100 px-4 py-3">
+          <div className="border-b border-green-100 px-4 py-3">
             <p className="text-sm font-medium text-slate-900">{userName}</p>
             <p className="text-xs text-slate-500">{roleLabel}</p>
           </div>
@@ -80,7 +80,7 @@ export function MobileNav({ items, userName, roleLabel }: {
                   aria-current={active ? 'page' : undefined}
                   className={[
                     'rounded-md px-3 py-2.5 text-sm font-medium',
-                    active ? 'bg-brand-50 text-brand-700' : 'text-slate-700 hover:bg-slate-100',
+                    active ? 'bg-green-700 text-white' : 'text-green-800 hover:bg-gold-100',
                   ].join(' ')}
                 >
                   {item.label}

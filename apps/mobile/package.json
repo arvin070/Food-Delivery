@@ -1,0 +1,10 @@
+{
+  "name": "@lunch/mobile",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "configure": "node scripts/configure.mjs",
+    "build:android": "node scripts/build-android.mjs",
+    "test": "node tests/site-config.test.mjs"
+  }
+}

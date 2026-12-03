@@ -36,7 +36,7 @@ export default async function LoginPage({
       </p>
 
       <p className="mt-6 text-center text-sm text-slate-500">
-        New to Lunch?{' '}
+        New to Amma Veetu Suvai?{' '}
         <Link href="/register" className="font-semibold text-brand-600 hover:text-brand-700">
           Create an account
         </Link>

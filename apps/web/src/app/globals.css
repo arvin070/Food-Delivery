@@ -7,6 +7,9 @@
     color-scheme: light;
   }
   body {
-    @apply bg-slate-50 text-slate-900 antialiased;
+    @apply bg-green-50 text-slate-900 antialiased;
+  }
+  ::selection {
+    @apply bg-gold-200 text-green-900;
   }
 }

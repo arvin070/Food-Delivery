@@ -157,20 +157,20 @@ export async function deliverOtp(
 
   const copy: Record<OtpPurpose, { subject: string; body: string }> = {
     PASSWORD_RESET: {
-      subject: "Reset your Lunch password",
-      body: `Your Lunch password reset code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes. If you did not request this, you can ignore this message.`,
+      subject: "Reset your Amma Veetu Suvai password",
+      body: `Your Amma Veetu Suvai password reset code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes. If you did not request this, you can ignore this message.`,
     },
     EMAIL_VERIFICATION: {
       subject: "Verify your email address",
-      body: `Your Lunch verification code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
+      body: `Your Amma Veetu Suvai verification code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
     },
     PHONE_VERIFICATION: {
       subject: "Verify your phone number",
-      body: `Your Lunch verification code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
+      body: `Your Amma Veetu Suvai verification code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
     },
     LOGIN: {
-      subject: "Your Lunch sign-in code",
-      body: `Your Lunch sign-in code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
+      subject: "Your Amma Veetu Suvai sign-in code",
+      body: `Your Amma Veetu Suvai sign-in code is ${code}. It expires in ${OTP_TTL_MINUTES} minutes.`,
     },
   };
 

@@ -19,7 +19,7 @@ export function renderTemplate(event: NotificationEvent, data: TemplateData) {
   const templates: Record<NotificationEvent, { title: string; body: string }> =
     {
       'account.created': {
-        title: 'Welcome to Lunch',
+        title: 'Welcome to Amma Veetu Suvai',
         body: 'Your account is ready. You can now order meals and manage your delivery preferences.',
       },
       'order.confirmed': {

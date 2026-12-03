@@ -28,7 +28,10 @@
     "db:verify": "node scripts/check-migrations.mjs",
     "test:browser:integration": "playwright test -c playwright.config.ts tests/browser/integration.spec.ts",
     "test:browser:security": "playwright test -c playwright.config.ts tests/browser/security.spec.ts",
-    "db:reconcile-order-status": "node scripts/reconcile-order-statuses.mjs"
+    "db:reconcile-order-status": "node scripts/reconcile-order-statuses.mjs",
+    "mobile:configure": "npm run configure -w @lunch/mobile --",
+    "mobile:android": "npm run build:android -w @lunch/mobile --",
+    "mobile:test": "npm run test -w @lunch/mobile"
   },
   "devDependencies": {
     "@playwright/test": "^1.64.1",

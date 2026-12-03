@@ -15,7 +15,7 @@ services:
       PORT: 3000
       HOSTNAME: 0.0.0.0
       API_INTERNAL_URL: http://api:4000
-      NEXT_PUBLIC_APP_NAME: Lunch
+      NEXT_PUBLIC_APP_NAME: Amma Veetu Suvai
     depends_on:
       api:
         condition: service_healthy

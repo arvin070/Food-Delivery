@@ -219,3 +219,7 @@ use mocked payment providers. Run database-writing suites sequentially.
 `npm run db:verify` checks the migration chain in a disposable local database.
 `npm run db:reconcile-order-status` provides bounded, audited repair of historical
 order roll-ups (dry-run by default); see Module 21 before applying it elsewhere.
+
+## Mobile apps
+
+Android APK and iOS project setup, build commands, and local-server connection instructions are in [apps/mobile/README.md](apps/mobile/README.md).

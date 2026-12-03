@@ -175,7 +175,7 @@ export function CorporateConsole({
         {!data.total && (
           <p>
             No companies linked yet. Create your company or ask its
-            administrator to add your existing Lunch account.
+            administrator to add your existing Amma Veetu Suvai account.
           </p>
         )}
         <Pager data={data} busy={busy} onPage={load} />
@@ -186,7 +186,7 @@ export function CorporateConsole({
         </summary>
         <p className="text-sm text-slate-600">
           You become the company administrator. You can configure employees and
-          policy immediately; company-funded ordering starts after Lunch
+          policy immediately; company-funded ordering starts after Amma Veetu Suvai
           approves a credit limit.
         </p>
         <form onSubmit={create} className="grid gap-4 sm:grid-cols-2">
@@ -502,7 +502,7 @@ function CompanyWorkspace({
         </div>
         {company.status !== 'ACTIVE' && (
           <p className="rounded-lg bg-amber-50 p-3 text-sm">
-            Company-funded ordering is unavailable until Lunch approves and
+            Company-funded ordering is unavailable until Amma Veetu Suvai approves and
             activates company credit.
           </p>
         )}
@@ -764,7 +764,7 @@ function CompanyWorkspace({
           </summary>
           <form className="grid gap-3 sm:grid-cols-2" onSubmit={addEmployee}>
             <label>
-              Existing Lunch account email
+              Existing Amma Veetu Suvai account email
               <input className={field} name="email" type="email" required />
             </label>
             <label>
@@ -950,7 +950,7 @@ function CompanyWorkspace({
               </Button>
             </form>
             <p className="mt-3 text-sm text-slate-500">
-              Lunch must connect a kitchen to a new office checkpoint before
+              Amma Veetu Suvai must connect a kitchen to a new office checkpoint before
               meals appear.
             </p>
           </details>

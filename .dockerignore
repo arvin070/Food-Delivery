@@ -11,3 +11,9 @@ coverage
 test-results
 playwright-report
 .pgdata
+apps/mobile/.build
+apps/mobile/artifacts
+**/*.keystore
+**/*.jks
+.aws
+.ssh

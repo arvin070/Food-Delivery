@@ -1,5 +1,5 @@
 /**
- * Transparent proxy to the Lunch API.
+ * Transparent proxy to the Amma Veetu Suvai API.
  *
  * The browser calls `/api/v1/...` on this origin; this handler forwards it to
  * the API and passes `Set-Cookie` straight back. Doing it this way means:
@@ -108,7 +108,7 @@ async function proxy(req: NextRequest, path: string[]): Promise<NextResponse> {
       {
         error: {
           code: "SERVICE_UNAVAILABLE",
-          message: "The Lunch service is unreachable. Please try again.",
+          message: "The Amma Veetu Suvai service is unreachable. Please try again.",
         },
       },
       { status: 503 },

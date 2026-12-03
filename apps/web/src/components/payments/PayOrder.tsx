@@ -42,7 +42,7 @@ export function PayOrder({ orderId, canPay }: { orderId: string; canPay: boolean
       };
       const gateway = new window.Razorpay!({
         key: result.checkout.key, order_id: result.checkout.orderId,
-        amount: result.checkout.amount, currency: result.checkout.currency, name: 'Lunch',
+        amount: result.checkout.amount, currency: result.checkout.currency, name: 'Amma Veetu Suvai',
         description: 'Meal order',
         handler: async (response: GatewayResult) => {
           try {

@@ -28,7 +28,7 @@ export interface PlannedSection {
 export const NAV_BY_ROLE: Record<UserRole, NavItem[]> = {
   CUSTOMER: [
     { href: '/meals', label: 'Browse meals' },
-    { href: '/intelligence', label: 'Lunch assistant' },
+    { href: '/intelligence', label: 'Amma Veetu Suvai assistant' },
     { href: '/institutions', label: 'Institutions' },
     { href: '/checkpoints', label: 'Checkpoints' },
     { href: '/corporate', label: 'Corporate meals' },
@@ -44,7 +44,7 @@ export const NAV_BY_ROLE: Record<UserRole, NavItem[]> = {
   ],
   STUDENT: [
     { href: '/meals', label: 'Browse meals' },
-    { href: '/intelligence', label: 'Lunch assistant' },
+    { href: '/intelligence', label: 'Amma Veetu Suvai assistant' },
     { href: '/institutions', label: 'Institutions' },
     { href: '/checkpoints', label: 'Checkpoints' },
     { href: '/corporate', label: 'Corporate meals' },
@@ -59,7 +59,7 @@ export const NAV_BY_ROLE: Record<UserRole, NavItem[]> = {
   ],
   PARENT: [
     { href: '/meals', label: 'Browse meals' },
-    { href: '/intelligence', label: 'Lunch assistant' },
+    { href: '/intelligence', label: 'Amma Veetu Suvai assistant' },
     { href: '/institutions', label: 'Institutions' },
     { href: '/checkpoints', label: 'Checkpoints' },
     { href: '/corporate', label: 'Corporate meals' },

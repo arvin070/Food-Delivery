@@ -58,12 +58,12 @@ export function IntelligenceDashboard({
     <div className="space-y-6">
       <header>
         <h1 className="text-3xl font-semibold">
-          {admin ? "Intelligence & planning" : "Lunch assistant"}
+          {admin ? "Intelligence & planning" : "Amma Veetu Suvai assistant"}
         </h1>
         <p className="mt-2 text-slate-600">
           {admin
             ? "Demand estimates and route suggestions for operational review."
-            : "Meal suggestions and answers based on your Lunch records."}
+            : "Meal suggestions and answers based on your Amma Veetu Suvai records."}
         </p>
       </header>
       {error && (
@@ -383,7 +383,7 @@ export function IntelligenceDashboard({
             )}
           </section>
           <section className={box}>
-            <h2 className="text-xl font-semibold">Ask Lunch</h2>
+            <h2 className="text-xl font-semibold">Ask Amma Veetu Suvai</h2>
             <p className="my-3 text-sm text-slate-600">
               I check your records before answering. Skips and other changes
               must be submitted through the relevant screen.

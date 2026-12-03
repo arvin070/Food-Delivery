@@ -14,7 +14,7 @@ test('browser login uses HttpOnly cookies and authorized pages render',async({pa
  await login(page);await expect(page).toHaveURL(/\/profile$/);await expect(page.getByRole('heading',{name:/profile/i}).first()).toBeVisible();
  const cookies=await context.cookies();expect(cookies.find(c=>c.name==='lunch_access_token')?.httpOnly).toBe(true);
  expect(await page.evaluate(()=>document.cookie)).not.toContain('lunch_access_token');
- await page.goto('/intelligence');await expect(page.getByRole('heading',{name:'Lunch assistant'})).toBeVisible();
+ await page.goto('/intelligence');await expect(page.getByRole('heading',{name:'Amma Veetu Suvai assistant'})).toBeVisible();
 });
 for(const next of ['//evil.example/steal','/\\evil.example/steal'])test('rejects external login redirect '+next,async({page})=>{
  await login(page,next);await expect(page).toHaveURL('http://127.0.0.1:3107/meals');

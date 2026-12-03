@@ -3,8 +3,8 @@ type Tone = 'error' | 'success' | 'info' | 'warning';
 const tones: Record<Tone, string> = {
   error: 'bg-red-50 text-red-800 ring-red-200',
   success: 'bg-green-50 text-green-800 ring-green-200',
-  info: 'bg-blue-50 text-blue-800 ring-blue-200',
-  warning: 'bg-amber-50 text-amber-900 ring-amber-200',
+  info: 'bg-brand-50 text-brand-800 ring-brand-200',
+  warning: 'bg-gold-50 text-gold-900 ring-gold-200',
 };
 
 export function Alert({

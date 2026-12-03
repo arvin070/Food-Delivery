@@ -485,7 +485,7 @@ function InstitutionWorkspace({ id }: { id: string }) {
           base + '/bulk-requests',
         ),
       );
-    }, 'Bulk meal request recorded for Lunch to review.');
+    }, 'Bulk meal request recorded for Amma Veetu Suvai to review.');
   }
   return (
     <div className="space-y-6">
@@ -869,7 +869,7 @@ function InstitutionWorkspace({ id }: { id: string }) {
           Bulk meal planning
         </summary>
         <p className="text-sm text-slate-600">
-          Tell Lunch your expected demand. Requests are non-binding; pricing and
+          Tell Amma Veetu Suvai your expected demand. Requests are non-binding; pricing and
           billing terms require a future agreement.
         </p>
         <form className="grid gap-3 sm:grid-cols-2" onSubmit={requestBulk}>
