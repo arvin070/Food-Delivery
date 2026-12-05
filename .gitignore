@@ -28,3 +28,6 @@ apps/mobile/artifacts/
 **/DerivedData/
 *.keystore
 *.jks
+
+# Personal files that are not part of the project
+Pictures/
